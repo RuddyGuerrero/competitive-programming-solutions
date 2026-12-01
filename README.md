@@ -11,6 +11,7 @@ C++ solutions to 600+ competitive programming problems, plus the ICPC team noteb
 | [CSAcademy](https://csacademy.com/) | [`competitions/csacademy`](competitions/csacademy) | 47 (15 rounds) |
 | Cuban Informatics Olympiad | [`competitions/cuba-olympiad`](competitions/cuba-olympiad) | 33 |
 | Google Kick Start & Hash Code | [`competitions/google-competitions`](competitions/google-competitions) | 7 |
+| [Advent of Code](https://adventofcode.com/) | [`competitions/advent-of-code`](competitions/advent-of-code) | 2 (2026 day 1) |
 
 ## Team notebooks (ICPC)
 
@@ -29,7 +30,8 @@ competitions/
 ├── csacademy/round-<n>/
 ├── usaco/
 ├── cuba-olympiad/{psn,nacional,provincial,oci}/
-└── google-competitions/{kick-start,hash-code}/
+├── google-competitions/{kick-start,hash-code}/
+└── advent-of-code/<year>/day-<nn>-<puzzle-name>/part-{one,two}.cpp
 team-references/
 ├── kfp-2014/
 └── 3n1-m4-2018/
