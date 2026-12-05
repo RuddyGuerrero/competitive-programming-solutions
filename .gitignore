@@ -20,3 +20,6 @@ a.out
 # OS files
 .DS_Store
 Thumbs.db
+
+# AI tooling cache
+.atl/

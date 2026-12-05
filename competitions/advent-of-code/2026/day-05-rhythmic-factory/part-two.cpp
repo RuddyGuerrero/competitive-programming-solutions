@@ -14,8 +14,6 @@ using vi = vector<int>;
 #define dbg(x)
 #endif
 
-
-
 int op(int n, string s){
     if (s == "[bksp]") {
         n /= 10;
