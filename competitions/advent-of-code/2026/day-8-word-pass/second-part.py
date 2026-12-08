@@ -14,6 +14,7 @@ def solve():
     start = int(line[-1]) + 100000000000000
     line = ftx.readline().strip().split()
     length = int(line[-1])
+    ftx.close()
     
     pos1 = 0
     cant1 = 1
@@ -22,8 +23,7 @@ def solve():
         l = l + cant1
         cant1 = cant1 + 1
         pos1 = pos1 + 1
-    # print(l, cant1, pos1)
-    # 100000012392321 14142137 14142136
+    # print(l, cant1, pos1) # 100000012392321 14142137 14142136
     start = pos1 + l - start - length
     
     pos = 0
@@ -32,11 +32,9 @@ def solve():
         seed = seed + seed[pos : pos+cant][::-1]
         cant = cant + 1
         pos = pos + 1
-        # print(len(seed))
         
     print(seed[start: start+length][::-1])
     
 if __name__ == "__main__":
     solve()     
-    
     
