@@ -27,7 +27,7 @@ def solve():
     pos = 0
     cant = 1
     while len(seed) <= pos1 + cant1:
-        seed = seed + seed[pos : pos+cant][::-1]
+        seed = seed + seed[pos: pos+cant][::-1]
         cant = cant + 1
         pos = pos + 1
         
