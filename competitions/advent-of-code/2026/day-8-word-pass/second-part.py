@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
 """
 Created on Tue Dec  8 06:14:32 2026
-
-@author: Jossy&Ruddy
 """
 
 def solve():
