@@ -22,7 +22,7 @@ def find_dist_to_S (board, N, M):
 
     return dist_to_S
 
-def bfs(board, dist_to_S, positions, N, M):
+def a_star(board, dist_to_S, positions):
     moves = [(0,1), (0,-1), (1, 0), (-1, 0)]
     visit = {positions: 0}
     q = []
@@ -70,7 +70,7 @@ def solve():
                 if board[i][j] == '@':
                     positions += (i, j)
         dist_to_S = find_dist_to_S (board, N, M)
-        dist = bfs(board, dist_to_S, positions, N, M)
+        dist = a_star(board, dist_to_S, positions)
         sol *= dist
     print(sol)
 
