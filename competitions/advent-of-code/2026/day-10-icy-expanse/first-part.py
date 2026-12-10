@@ -2,7 +2,7 @@ from collections import deque
 
 def bfs(board, x, y):
     moves = [(0,1), (0,-1), (1, 0), (-1, 0)]
-    visit = set((x, y))
+    visit = {(x, y)}
     q = deque([(x, y, 0)])
     while len(q) > 0:
         x, y, c = q.popleft()
@@ -13,8 +13,7 @@ def bfs(board, x, y):
             ny = y + my
             if board[nx][ny] != "#" and (nx, ny) not in visit:
                 q.append([nx, ny, c+1])
-                visit.add((x, y))
-    print("ERROR")
+                visit.add((nx, ny))
     return -1
 
 def solve():
@@ -34,3 +33,4 @@ def solve():
     print(sol)
 
 solve()
+
