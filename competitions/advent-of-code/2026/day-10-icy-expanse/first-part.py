@@ -12,7 +12,7 @@ def bfs(board, x, y):
             nx = x + mx
             ny = y + my
             if board[nx][ny] != "#" and (nx, ny) not in visit:
-                q.append([nx, ny, c+1])
+                q.append((nx, ny, c+1))
                 visit.add((nx, ny))
     return -1
 
