@@ -6,8 +6,8 @@ def apply_instruction(acc, instruction):
     return acc
 
 def solve(acc):
-    ftx = open("input.in", "r")
-    lines = ftx.read().split("\n")
+    with open("input.in", "r") as f:
+        lines = f.read().split("\n")
     for line in lines:
         instruction = line.split()
         if "if" in line:
