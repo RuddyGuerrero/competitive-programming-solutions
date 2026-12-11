@@ -1,5 +1,4 @@
 import sys
-import random
 sys.setrecursionlimit(100000)
 
 class Restart(Exception):

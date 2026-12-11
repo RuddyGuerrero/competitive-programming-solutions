@@ -1,7 +1,6 @@
 import sys
 sys.setrecursionlimit(100000)
 
-
 def microseconds_to_print(board, N, M):
     microseconds  = {'|':2, '-':3, 'F':5,'7':7, 'L':11, 'J':13}
     total_time = 0
