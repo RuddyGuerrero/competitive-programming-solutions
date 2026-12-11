@@ -127,18 +127,7 @@ def is_ok(board, i, j):
     else:
         return -2
 
-
-def backtracking (board, i, j):
-    
-    if i == N:
-        if is_ok(board, 0, 1) == 1:
-            return microseconds_to_print(board, N, M)
-        return -1
-    
-    if board[i][j] != '.':
-        ni, nj = next_i_j(i, j)
-        return backtracking (board, ni, nj)
-    
+def get_pos(board, i, j):
     pos = ""
     if (i == 0 or board[i-1][j] not in above) and (j == 0 or board[i][j-1] not in left) and (j < M-1 and board[i][j+1] in right1) and (i < N-1 and board[i+1][j] in below1):
         pos += 'F'
@@ -152,6 +141,20 @@ def backtracking (board, i, j):
         pos += "|"
     if (i == 0 or board[i-1][j] not in above) and (i == N-1 or board[i+1][j] not in below) and (j > 0 and board[i][j-1] in left1) and (j < M-1 and board[i][j+1] in right1):
         pos += "-"
+    return pos
+
+def backtracking (board, i, j):
+    
+    if i == N:
+        if is_ok(board, 0, 1) == 1:
+            return microseconds_to_print(board, N, M)
+        return -1
+    
+    if board[i][j] != '.':
+        ni, nj = next_i_j(i, j)
+        return backtracking (board, ni, nj)
+    
+    pos = get_pos(board, i, j)
     
     if pos == "":
         return -1
@@ -182,19 +185,7 @@ def backtracking (board, i, j):
                         continue          
                     
                     conn += 1
-                    pos2 = ""
-                    if (j == 0 or board[i][j-1] not in left) and (j == M-1 or board[i][j+1] not in right) and (i > 0 and board[i-1][j] in above1) and (i < N-1 and board[i+1][j] in below1):
-                        pos2 += "|"
-                    if (i == 0 or board[i-1][j] not in above) and (i == N-1 or board[i+1][j] not in below) and (j > 0 and board[i][j-1] in left1) and (j < M-1 and board[i][j+1] in right1):
-                        pos2 += "-"
-                    if (i == 0 or board[i-1][j] not in above) and (j == 0 or board[i][j-1] not in left) and (j < M-1 and board[i][j+1] in right1) and (i < N-1 and board[i+1][j] in below1):
-                        pos2 += 'F'
-                    if (i == 0 or board[i-1][j] not in above) and (j == M-1 or board[i][j+1] not in right) and (j > 0 and board[i][j-1] in left1) and (i  < N-1 and board[i+1][j] in below1):
-                        pos2 += '7'
-                    if (i == N-1 or board[i+1][j] not in below) and (j == 0 or board[i][j-1] not in left) and (j < M-1 and board[i][j+1] in right1) and (i > 0 and board[i-1][j] in above1):
-                        pos2 += "L"
-                    if (i == N-1 or board[i+1][j] not in below) and (j == M-1 or board[i][j+1] not in right) and (j > 0 and board[i][j-1] in left1) and (i > 0 and board[i-1][j] in above1):
-                        pos2 += "J"
+                    pos2 = get_pos(board, i, j)
                         
                     if len(pos2) == 1:
                         board[i][j] = pos2
