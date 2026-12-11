@@ -23,3 +23,6 @@ Thumbs.db
 
 # AI tooling cache
 .atl/
+
+# Puzzle inputs (Advent of Code asks not to publish them)
+input.in
