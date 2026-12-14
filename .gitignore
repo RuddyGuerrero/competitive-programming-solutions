@@ -24,5 +24,6 @@ Thumbs.db
 # AI tooling cache
 .atl/
 
-# Puzzle inputs (Advent of Code asks not to publish them)
+# Puzzle inputs: Advent of Code asks not to publish them; same for the Everybody Codes downloads
 input.in
+everybody_codes_*.txt
