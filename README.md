@@ -1,6 +1,6 @@
 # My Competitive Programming Solutions
 
-C++ solutions to 600+ competitive programming problems, plus the ICPC team notebooks I used in contests.
+Solutions to 600+ competitive programming problems, mostly in C++ with some in Python, plus the ICPC team notebooks I used in contests.
 
 ## At a glance
 
@@ -12,6 +12,7 @@ C++ solutions to 600+ competitive programming problems, plus the ICPC team noteb
 | Cuban Informatics Olympiad | [`competitions/cuba-olympiad`](competitions/cuba-olympiad) |
 | Google Kick Start & Hash Code | [`competitions/google-competitions`](competitions/google-competitions) |
 | [Advent of Code](https://adventofcode.com/) | [`competitions/advent-of-code`](competitions/advent-of-code) |
+| [Everybody Codes](https://everybody.codes/) | [`competitions/everybody-codes`](competitions/everybody-codes) |
 
 ## Team notebooks (ICPC)
 
@@ -31,7 +32,8 @@ competitions/
 ├── usaco/
 ├── cuba-olympiad/{psn,nacional,provincial,oci}/
 ├── google-competitions/{kick-start,hash-code}/
-└── advent-of-code/<year>/day-<nn>-<puzzle-name>/part-{one,two}.cpp
+├── advent-of-code/<year>/day-<nn>-<puzzle-name>/      # one file per part (.cpp or .py)
+└── everybody-codes/<year>/quest-<n>-<quest-name>/part-{I,II,III}.py
 team-references/
 ├── kfp-2014/
 └── 3n1-m4-2018/
@@ -45,6 +47,13 @@ Solutions are single-file C++ programs reading from standard input:
 ```bash
 g++ -std=c++17 -O2 -o solution "competitions/codeforces/contest-0009/a-die-roll.cpp"
 ./solution < input.txt
+```
+
+Python puzzle solutions read their input from a file in their own folder (`input.in` for Advent of Code, the downloaded `everybody_codes_*.txt` for Everybody Codes), so run them from there:
+
+```bash
+cd competitions/advent-of-code/2026/day-07-lava-flows
+python first-part.py
 ```
 
 > Older USACO and olympiad solutions use `freopen("<name>.in", ...)` and read from files named after the problem.
