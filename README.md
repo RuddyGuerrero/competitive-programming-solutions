@@ -4,14 +4,14 @@ C++ solutions to 600+ competitive programming problems, plus the ICPC team noteb
 
 ## At a glance
 
-| Source | Folder | Solutions |
-|--------|--------|----------:|
-| [Codeforces](https://codeforces.com/) | [`competitions/codeforces`](competitions/codeforces) | 323 (104 contests) |
-| [USACO](http://usaco.org/) | [`competitions/usaco`](competitions/usaco) | 200 |
-| [CSAcademy](https://csacademy.com/) | [`competitions/csacademy`](competitions/csacademy) | 47 (15 rounds) |
-| Cuban Informatics Olympiad | [`competitions/cuba-olympiad`](competitions/cuba-olympiad) | 33 |
-| Google Kick Start & Hash Code | [`competitions/google-competitions`](competitions/google-competitions) | 7 |
-| [Advent of Code](https://adventofcode.com/) | [`competitions/advent-of-code`](competitions/advent-of-code) | 8 (2026 days 1-4) |
+| Source | Folder |
+|--------|--------|
+| [Codeforces](https://codeforces.com/) | [`competitions/codeforces`](competitions/codeforces) |
+| [USACO](http://usaco.org/) | [`competitions/usaco`](competitions/usaco) |
+| [CSAcademy](https://csacademy.com/) | [`competitions/csacademy`](competitions/csacademy) |
+| Cuban Informatics Olympiad | [`competitions/cuba-olympiad`](competitions/cuba-olympiad) |
+| Google Kick Start & Hash Code | [`competitions/google-competitions`](competitions/google-competitions) |
+| [Advent of Code](https://adventofcode.com/) | [`competitions/advent-of-code`](competitions/advent-of-code) |
 
 ## Team notebooks (ICPC)
 
