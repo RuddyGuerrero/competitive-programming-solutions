@@ -1,0 +1,10 @@
+# Scratch area: ignore everything here except the tooling.
+# Finished solutions are moved to competitions/.
+*
+!.gitignore
+!.gitattributes
+!run.sh
+!template.cpp
+!template.py
+!.vscode/
+!.vscode/settings.json

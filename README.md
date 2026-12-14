@@ -35,6 +35,7 @@ competitions/
 team-references/
 ├── kfp-2014/
 └── 3n1-m4-2018/
+workspace/                 # scratch area for live contests: templates + runner
 ```
 
 ## Build and run
@@ -53,6 +54,18 @@ To rebuild a team notebook (requires a LaTeX distribution):
 ```bash
 cd team-references/kfp-2014
 pdflatex reference.tex
+```
+
+## Contest workspace
+
+[`workspace/`](workspace) is where problems are solved during a contest. Everything in it except the templates and the runner is git-ignored; finished solutions are moved to `competitions/`.
+
+```bash
+cd workspace
+./run.sh a new        # creates a.cpp from template.cpp (and an empty a.in)
+./run.sh a new py     # creates a.py from template.py
+./run.sh a            # compiles/runs a.cpp or a.py with a.in as input
+./run.sh a.py         # picks the language explicitly when both exist
 ```
 
 ## Conventions
