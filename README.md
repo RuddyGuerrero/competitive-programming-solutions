@@ -32,7 +32,7 @@ competitions/
 ├── usaco/
 ├── cuba-olympiad/{psn,nacional,provincial,oci}/
 ├── google-competitions/{kick-start,hash-code}/
-├── advent-of-code/<year>/day-<nn>-<puzzle-name>/      # one file per part (.cpp or .py)
+├── advent-of-code/<year>/day-<nn>-<puzzle-name>/part-{one,two}.{cpp,py}
 └── everybody-codes/<year>/quest-<n>-<quest-name>/part-{i,ii,iii}.py
 team-references/
 ├── kfp-2014/
@@ -52,8 +52,8 @@ g++ -std=c++17 -O2 -o solution "competitions/codeforces/contest-0009/a-die-roll.
 Python puzzle solutions read their input from a file in their own folder (`input.in` for Advent of Code, the downloaded `everybody_codes_*.txt` for Everybody Codes), so run them from there:
 
 ```bash
-cd competitions/advent-of-code/2026/day-07-lava-flows
-python first-part.py
+cd competitions/advent-of-code/2026/day-08-word-pass
+python part-one.py
 ```
 
 > Older USACO and olympiad solutions use `freopen("<name>.in", ...)` and read from files named after the problem.
