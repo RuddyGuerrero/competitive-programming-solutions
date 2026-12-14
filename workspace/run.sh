@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Usage: ./run.sh a              -> runs a.cpp or a.py (whichever exists) with a.in (or keyboard input if a.in is missing)
 #        ./run.sh a.cpp | a.py   -> same, but picks the language explicitly (needed if both a.cpp and a.py exist)
-#        ./run.sh a new          -> creates a.cpp from template.cpp
+#        ./run.sh a new cpp      -> creates a.cpp from template.cpp (cpp is the default, so "./run.sh a new" works too)
 #        ./run.sh a new py       -> creates a.py from template.py
 set -e
 arg="$1"

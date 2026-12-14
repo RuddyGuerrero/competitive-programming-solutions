@@ -62,8 +62,9 @@ pdflatex reference.tex
 
 ```bash
 cd workspace
-./run.sh a new        # creates a.cpp from template.cpp (and an empty a.in)
+./run.sh a new cpp    # creates a.cpp from template.cpp (and an empty a.in)
 ./run.sh a new py     # creates a.py from template.py
+./run.sh a new        # same as "new cpp": C++ is the default
 ./run.sh a            # compiles/runs a.cpp or a.py with a.in as input
 ./run.sh a.py         # picks the language explicitly when both exist
 ```
