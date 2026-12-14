@@ -33,7 +33,7 @@ competitions/
 ├── cuba-olympiad/{psn,nacional,provincial,oci}/
 ├── google-competitions/{kick-start,hash-code}/
 ├── advent-of-code/<year>/day-<nn>-<puzzle-name>/      # one file per part (.cpp or .py)
-└── everybody-codes/<year>/quest-<n>-<quest-name>/part-{I,II,III}.py
+└── everybody-codes/<year>/quest-<n>-<quest-name>/part-{i,ii,iii}.py
 team-references/
 ├── kfp-2014/
 └── 3n1-m4-2018/
