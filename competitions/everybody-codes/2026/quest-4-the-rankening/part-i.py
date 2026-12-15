@@ -7,7 +7,7 @@ from collections import defaultdict      # dict with a default value for missing
 
 
 def solve():
-    with open("everybody_codes_e2026_q04_p2.txt", "r") as f:
+    with open("everybody_codes_e2026_q04_p1.txt", "r") as f:
         lines = [ line.split() for line in f.read().split("\n")]
     
     d = defaultdict(int)
